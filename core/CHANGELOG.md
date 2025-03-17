@@ -1,5 +1,20 @@
 # @tabler/core
 
+## 1.2.0
+
+### Minor Changes
+
+- c59bc9d: Add gradient background utilities
+
+### Patch Changes
+
+- aea3b0a: Rollback accordion component structure
+- 2f8a372: Add Bootstrap components to Tabler JS
+- 473fa38: Apply border radius to `tom-select` on focus
+- 922bb03: Minor spelling and grammar improvements to emails docs
+- e3d68d6: Fix `autosize` and `input mask` plugins to use window scope
+- 6b6617a: Improve README
+
 ## 1.1.1
 
 ### Patch Changes
